@@ -1,0 +1,23 @@
+<odoo>
+
+<template id="report_saleorder_document_inherit"
+          inherit_id="sale.report_saleorder_document">
+
+    <xpath expr="//table" position="before">
+
+        <t t-if="o.new_field">
+            <p>
+                <strong>New Field:</strong>
+                <t t-esc="o.new_field"/>
+            </p>
+        </t>
+
+        <t t-else="">
+            <p>Поле New Field пустое!!!</p>
+        </t>
+
+    </xpath>
+
+</template>
+
+</odoo>
